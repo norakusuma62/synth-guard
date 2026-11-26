@@ -1,0 +1,2 @@
+-- synth-guard — minimal Lua helper module
+-- Author: @norakusuma62
